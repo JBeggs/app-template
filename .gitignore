@@ -89,3 +89,5 @@ vite.config.ts.timestamp-*
 *.swp
 *.swo
 *~
+.env.local
+.coverage
